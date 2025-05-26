@@ -75,4 +75,3 @@ lib/
 - Flutter team for the amazing framework
 - Google Fonts for typography
 - Material Design team for UI guidelines
-# Art-Gallery---Flutter-UI-Application
